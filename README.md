@@ -1,16 +1,45 @@
-# React + Vite
+# Admin Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React admin dashboard built with Vite, featuring user management, plan management, and more.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- React 19
+- Vite
+- React Router
+- Axios
+- Lucide React (icons)
+- ESLint
 
-## React Compiler
+## Development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Building
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run build
+npm run preview
+```
+
+## Deployment to Netlify
+
+This project is configured for easy deployment to Netlify:
+
+1. Push your code to a Git repository (GitHub, GitLab, etc.)
+2. Connect your repository to Netlify
+3. Netlify will automatically detect the `netlify.toml` configuration and deploy your app
+4. The build command is `npm run build` and the publish directory is `dist`
+
+### Manual Deployment
+
+You can also deploy manually by:
+1. Running `npm run build`
+2. Dragging the `dist` folder to Netlify's deploy page
+
+## Environment Variables
+
+Make sure to set any required environment variables in your Netlify dashboard under Site Settings > Environment Variables.
