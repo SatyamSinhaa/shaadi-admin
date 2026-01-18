@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // const API_BASE_URL = 'http://localhost:8080'; // Local development
-const API_BASE_URL = 'https://shaadi-backend-g6od.onrender.com'; // Production backend on Render
+const API_BASE_URL = 'https://hamarjodi-backend-trwgz.ondigitalocean.app'; // Production backend on Render
 
 const api = axios.create({
   baseURL: API_BASE_URL,
